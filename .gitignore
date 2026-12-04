@@ -1,0 +1,17 @@
+node_modules
+dist
+build
+.env
+.env.local
+apps/web/.env
+apps/api/.env
+*.log
+.DS_Store
+coverage
+.turbo
+*.tsbuildinfo
+.vite
+legacy/**/__pycache__
+legacy/**/.venv
+legacy/**/venv
+.supabase

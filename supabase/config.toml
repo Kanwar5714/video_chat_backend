@@ -1,0 +1,9 @@
+# Minimal Supabase CLI config. Link with: npx supabase link
+project_id = "campus-connect"
+
+[auth]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
